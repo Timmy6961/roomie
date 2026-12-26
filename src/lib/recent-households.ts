@@ -4,7 +4,7 @@ export type RecentHousehold = {
   visitedAt: number;
 };
 
-const KEY = "roost_recent_households_v1";
+const KEY = "roomie_recent_households_v1";
 
 export function loadRecentHouseholds(): RecentHousehold[] {
   if (typeof window === "undefined") return [];

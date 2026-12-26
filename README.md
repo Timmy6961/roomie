@@ -1,4 +1,4 @@
-# Roost — Shared Household Expenses & Chores
+# Roomie — Shared Household Expenses & Chores
 
 A dead-simple, mobile-first shared household expense and chore tracker built with **Next.js 15 (App Router)**, **TypeScript**, **Tailwind CSS**, **shadcn/ui**, and **Supabase**.
 
@@ -41,12 +41,12 @@ cp .env.example .env.local
 ```env
 SUPABASE_URL=https://YOUR_PROJECT.supabase.co
 SUPABASE_SECRET_KEY=sb_secret_...   # or SUPABASE_SERVICE_ROLE_KEY
-ROOST_SECRET=replace-with-a-random-32-char-secret
+ROOMIE_SECRET=replace-with-a-random-32-char-secret
 NEXT_PUBLIC_SITE_URL=http://localhost:3000
 
 # Optional: enables email reminders via Resend
 RESEND_API_KEY=
-RESEND_FROM=Roost <onboarding@resend.dev>
+RESEND_FROM=Roomie <onboarding@resend.dev>
 ```
 
 ### 3. Run locally

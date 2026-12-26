@@ -15,7 +15,7 @@ export function RoostLogo({ className }: { className?: string }) {
           <circle cx="12" cy="14" r="2" fill="currentColor" />
         </svg>
       </span>
-      <span className="text-[1.05rem]">Roost</span>
+      <span className="text-[1.05rem]">Roomie</span>
     </span>
   );
 }

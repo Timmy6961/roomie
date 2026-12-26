@@ -19,7 +19,7 @@ export default function HouseholdNotFound() {
         <Button asChild size="lg" className="w-full">
           <Link href="/">
             <ArrowLeft className="size-4" />
-            Back to Roost
+            Back to Roomie
           </Link>
         </Button>
       </div>

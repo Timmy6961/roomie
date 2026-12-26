@@ -83,7 +83,7 @@ export default function LandingPage() {
             </div>
             <h3 className="font-semibold">Chores that rotate themselves</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Check off “Take out bins” and Roost automatically schedules next week’s turn for the
+              Check off “Take out bins” and Roomie automatically schedules next week’s turn for the
               next housemate in line.
             </p>
           </div>
@@ -91,7 +91,7 @@ export default function LandingPage() {
       </main>
 
       <footer className="mx-auto w-full max-w-5xl px-4 sm:px-6 py-6 text-xs text-muted-foreground flex flex-wrap items-center justify-between gap-2 border-t">
-        <span>Roost — built for peaceful shared homes.</span>
+        <span>Roomie — built for peaceful shared homes.</span>
         <span>No sign-up required · Link is the key</span>
       </footer>
     </div>

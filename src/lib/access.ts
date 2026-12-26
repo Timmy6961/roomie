@@ -37,15 +37,15 @@ export async function verifyPassword(password: string, stored: string) {
 }
 
 function secret() {
-  return process.env.ROOST_SECRET || getServiceKey();
+  return process.env.ROOMIE_SECRET || process.env.ROOST_SECRET || getServiceKey();
 }
 
 function accessToken(householdId: string, passwordHash: string) {
   return createHmac("sha256", secret()).update(`${householdId}:${passwordHash}`).digest("base64url");
 }
 
-const accessCookieName = (householdId: string) => `roost_access_${householdId}`;
-export const meCookieName = (householdId: string) => `roost_me_${householdId}`;
+const accessCookieName = (householdId: string) => `roomie_access_${householdId}`;
+export const meCookieName = (householdId: string) => `roomie_me_${householdId}`;
 
 type HouseholdRow = {
   id: string;

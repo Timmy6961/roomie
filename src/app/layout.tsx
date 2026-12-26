@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Roost — Shared expenses & chores, minus the drama",
-    template: "%s · Roost",
+    default: "Roomie — Shared expenses & chores, minus the drama",
+    template: "%s · Roomie",
   },
   description:
     "The lightest shared household expense and chore tracker. No accounts or app installs — just share one link.",

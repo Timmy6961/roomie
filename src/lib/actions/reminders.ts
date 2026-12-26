@@ -94,7 +94,7 @@ export async function sendReminderEmail(householdId: string, toEmail: string) {
 
     lines.push(`Open household: ${householdUrl}`);
 
-    const from = process.env.RESEND_FROM || "Roost <onboarding@resend.dev>";
+    const from = process.env.RESEND_FROM || "Roomie <onboarding@resend.dev>";
     const res = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: {
@@ -111,7 +111,7 @@ export async function sendReminderEmail(householdId: string, toEmail: string) {
 
     if (!res.ok) {
       const body = await res.text().catch(() => "");
-      console.error("[roost] Resend error:", res.status, body);
+      console.error("[roomie] Resend error:", res.status, body);
       throw new UserError("Could not send email right now. Check your Resend settings.");
     }
 

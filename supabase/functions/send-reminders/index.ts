@@ -20,7 +20,7 @@ Deno.serve(async (req) => {
   const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
   const resendKey = Deno.env.get("RESEND_API_KEY");
   const siteUrl = (Deno.env.get("SITE_URL") ?? "http://localhost:3000").replace(/\/$/, "");
-  const from = Deno.env.get("RESEND_FROM") ?? "Roost <onboarding@resend.dev>";
+  const from = Deno.env.get("RESEND_FROM") ?? "Roomie <onboarding@resend.dev>";
 
   if (!supabaseUrl || !serviceKey || !resendKey) {
     return Response.json(
