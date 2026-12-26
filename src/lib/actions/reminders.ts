@@ -39,7 +39,14 @@ export async function sendReminderEmail(householdId: string, toEmail: string) {
     const dueChores = openChores.filter((c) => c.due_date && c.due_date <= today);
     const dueRecurring = recurring.filter((r) => r.next_due_date <= today);
 
-    const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
+    const siteUrl = (
+      process.env.NEXT_PUBLIC_SITE_URL ||
+      (process.env.VERCEL_PROJECT_PRODUCTION_URL
+        ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+        : process.env.VERCEL_URL
+          ? `https://${process.env.VERCEL_URL}`
+          : "http://localhost:3000")
+    ).replace(/\/$/, "");
     const householdUrl = `${siteUrl}/h/${householdId}`;
 
     const lines: string[] = [];
